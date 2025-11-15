@@ -1,0 +1,28 @@
+# Extension packaging
+*.crx
+*.pem
+*.zip
+
+# Icons (generated)
+icons/*.png
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node modules (if using build tools)
+node_modules/
+package-lock.json
+
+# Temporary files
+*.tmp
+*.temp

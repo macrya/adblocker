@@ -1,0 +1,35 @@
+{
+  "name": "ultimate-adblocker",
+  "version": "1.0.0",
+  "description": "Comprehensive ad blocker for desktop and mobile browsers. Blocks all ads, trackers, and annoyances.",
+  "main": "background.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "package": "zip -r ultimate-adblocker.zip . -x '*.git*' -x 'node_modules/*' -x '*.zip'",
+    "lint": "eslint *.js"
+  },
+  "keywords": [
+    "adblocker",
+    "ad-blocker",
+    "privacy",
+    "tracker-blocker",
+    "browser-extension",
+    "chrome-extension",
+    "manifest-v3"
+  ],
+  "author": "Ultimate AdBlocker Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/macrya/adblocker"
+  },
+  "browser_extension": {
+    "manifest_version": 3,
+    "supports": [
+      "chrome",
+      "edge",
+      "brave",
+      "opera"
+    ]
+  }
+}

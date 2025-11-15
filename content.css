@@ -1,0 +1,175 @@
+/* Ultimate AdBlocker - Cosmetic Filtering CSS */
+
+/* Hide common ad containers */
+.ad,
+.ads,
+.advert,
+.advertisement,
+.advertising,
+.ad-container,
+.ad_container,
+.ad-banner,
+.ad-slot,
+.ad-wrapper,
+.ad-content,
+.banner-ad,
+.banner_ad,
+.sponsored-content,
+.sponsored-post,
+.sponsored,
+[class*="advertisement"],
+[id*="advertisement"],
+[class*="ad-container"],
+[id*="ad-container"],
+[class*="sponsored"],
+[id*="sponsored"] {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  height: 0 !important;
+  width: 0 !important;
+  position: absolute !important;
+  left: -9999px !important;
+}
+
+/* Hide Google ads */
+#google_ads_iframe,
+.google-ad,
+.google_ad,
+.adsbygoogle,
+ins.adsbygoogle,
+[id*="google_ads"],
+[class*="google_ads"] {
+  display: none !important;
+  visibility: hidden !important;
+}
+
+/* Hide video ads */
+.video-ads,
+.preroll-ads,
+.video-advertisement,
+[class*="video-ad"],
+[id*="video-ad"] {
+  display: none !important;
+}
+
+/* Hide sidebar/footer ads */
+.sidebar-ad,
+.footer-ad,
+.header-ad,
+[class*="sidebar-ad"],
+[class*="footer-ad"],
+[class*="header-ad"] {
+  display: none !important;
+}
+
+/* Hide popups and overlays */
+.popup-ad,
+.modal-ad,
+.overlay-ad,
+[class*="popup-ad"],
+[class*="modal-ad"],
+[class*="overlay-ad"] {
+  display: none !important;
+}
+
+/* Hide cookie banners */
+.cookie-notice,
+.cookie-banner,
+.cookie-consent,
+.gdpr-banner,
+.privacy-banner,
+[class*="cookie-notice"],
+[id*="cookie-notice"],
+[class*="cookie-banner"],
+[id*="cookie-banner"],
+[class*="cookie-consent"],
+[id*="cookie-consent"],
+[class*="gdpr-banner"],
+[class*="privacy-banner"] {
+  display: none !important;
+}
+
+/* Hide social share widgets */
+.social-share,
+.share-buttons,
+.social-buttons,
+[class*="social-share"],
+[class*="share-button"] {
+  display: none !important;
+}
+
+/* Hide newsletter popups */
+.newsletter-popup,
+.newsletter-modal,
+.email-signup,
+[class*="newsletter-popup"],
+[class*="newsletter-modal"],
+[class*="email-popup"] {
+  display: none !important;
+}
+
+/* Hide Taboola/Outbrain content */
+[class*="taboola"],
+[id*="taboola"],
+[class*="outbrain"],
+[id*="outbrain"],
+.related-articles-ad,
+.recommended-content-ad {
+  display: none !important;
+}
+
+/* Hide tracking pixels */
+img[width="1"][height="1"],
+img[style*="width: 1px"],
+img[style*="height: 1px"] {
+  display: none !important;
+}
+
+/* Hide ad iframes */
+iframe[src*="doubleclick"],
+iframe[src*="googlesyndication"],
+iframe[src*="/ads/"],
+iframe[id*="google_ads"],
+iframe[id*="ad"],
+iframe[class*="ad"] {
+  display: none !important;
+}
+
+/* Hide live chat widgets */
+[class*="live-chat"],
+[id*="live-chat"],
+[class*="livechat"],
+[id*="livechat"],
+[class*="intercom"],
+[class*="drift"],
+[class*="tawk"] {
+  display: none !important;
+}
+
+/* Remove ad spaces */
+[data-ad],
+[data-advertisement],
+[data-ad-slot],
+[data-ad-unit],
+[data-adblocked="true"] {
+  display: none !important;
+  height: 0 !important;
+  width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* Prevent body scroll lock from popups */
+body.modal-open,
+body.popup-open,
+body[style*="overflow: hidden"] {
+  overflow: auto !important;
+}
+
+/* Hide push notification prompts */
+[class*="push-notification"],
+[id*="push-notification"],
+[class*="notification-prompt"] {
+  display: none !important;
+}

@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ultimate AdBlocker - Settings</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      padding: 40px 20px;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      background: rgba(255, 255, 255, 0.95);
+      border-radius: 16px;
+      padding: 40px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .header h1 {
+      font-size: 32px;
+      color: #333;
+      margin-bottom: 8px;
+    }
+
+    .header p {
+      color: #666;
+      font-size: 14px;
+    }
+
+    .section {
+      margin-bottom: 32px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid #e0e0e0;
+    }
+
+    .section:last-child {
+      border-bottom: none;
+    }
+
+    .section-title {
+      font-size: 20px;
+      font-weight: 600;
+      color: #333;
+      margin-bottom: 16px;
+    }
+
+    .setting-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px;
+      background: #f8f9fa;
+      border-radius: 8px;
+      margin-bottom: 12px;
+      transition: background 0.3s ease;
+    }
+
+    .setting-item:hover {
+      background: #f0f1f3;
+    }
+
+    .setting-info h3 {
+      font-size: 16px;
+      color: #333;
+      margin-bottom: 4px;
+    }
+
+    .setting-info p {
+      font-size: 13px;
+      color: #666;
+    }
+
+    .toggle-switch {
+      position: relative;
+      width: 56px;
+      height: 28px;
+    }
+
+    .toggle-switch input {
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+
+    .slider {
+      position: absolute;
+      cursor: pointer;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-color: #ccc;
+      transition: 0.4s;
+      border-radius: 28px;
+    }
+
+    .slider:before {
+      position: absolute;
+      content: "";
+      height: 20px;
+      width: 20px;
+      left: 4px;
+      bottom: 4px;
+      background-color: white;
+      transition: 0.4s;
+      border-radius: 50%;
+    }
+
+    input:checked + .slider {
+      background-color: #667eea;
+    }
+
+    input:checked + .slider:before {
+      transform: translateX(28px);
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+      margin-top: 16px;
+    }
+
+    .stat-card {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 20px;
+      border-radius: 12px;
+      text-align: center;
+    }
+
+    .stat-card h4 {
+      font-size: 14px;
+      opacity: 0.9;
+      margin-bottom: 8px;
+    }
+
+    .stat-card p {
+      font-size: 28px;
+      font-weight: 700;
+    }
+
+    .whitelist-list {
+      max-height: 200px;
+      overflow-y: auto;
+      margin-top: 16px;
+      background: #f8f9fa;
+      border-radius: 8px;
+      padding: 12px;
+    }
+
+    .whitelist-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 12px;
+      background: white;
+      border-radius: 6px;
+      margin-bottom: 8px;
+    }
+
+    .whitelist-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .remove-btn {
+      background: #f44336;
+      color: white;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 12px;
+      transition: background 0.3s ease;
+    }
+
+    .remove-btn:hover {
+      background: #d32f2f;
+    }
+
+    .btn {
+      padding: 12px 24px;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn.secondary {
+      background: #e0e0e0;
+      color: #333;
+    }
+
+    .btn.secondary:hover {
+      background: #d0d0d0;
+    }
+
+    .action-buttons {
+      display: flex;
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 32px;
+      color: #999;
+    }
+
+    .footer {
+      margin-top: 32px;
+      text-align: center;
+      color: #666;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>Ultimate AdBlocker</h1>
+      <p>Configure your ad blocking settings</p>
+    </div>
+
+    <div class="section">
+      <h2 class="section-title">Statistics</h2>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <h4>Total Blocked</h4>
+          <p id="totalBlocked">0</p>
+        </div>
+        <div class="stat-card">
+          <h4>Session Blocked</h4>
+          <p id="sessionBlocked">0</p>
+        </div>
+        <div class="stat-card">
+          <h4>Efficiency</h4>
+          <p id="efficiency">100%</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2 class="section-title">Blocking Settings</h2>
+
+      <div class="setting-item">
+        <div class="setting-info">
+          <h3>Block Ads</h3>
+          <p>Block advertisements from major ad networks</p>
+        </div>
+        <label class="toggle-switch">
+          <input type="checkbox" id="blockAds" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="setting-item">
+        <div class="setting-info">
+          <h3>Block Trackers</h3>
+          <p>Block tracking scripts and analytics</p>
+        </div>
+        <label class="toggle-switch">
+          <input type="checkbox" id="blockTrackers" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="setting-item">
+        <div class="setting-info">
+          <h3>Block Social Widgets</h3>
+          <p>Block social media share buttons and embeds</p>
+        </div>
+        <label class="toggle-switch">
+          <input type="checkbox" id="blockSocial" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="setting-item">
+        <div class="setting-info">
+          <h3>Block Annoyances</h3>
+          <p>Block cookie notices, popups, and chat widgets</p>
+        </div>
+        <label class="toggle-switch">
+          <input type="checkbox" id="blockAnnoyances" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="setting-item">
+        <div class="setting-info">
+          <h3>Enable Cosmetic Filtering</h3>
+          <p>Hide ad placeholders and empty containers</p>
+        </div>
+        <label class="toggle-switch">
+          <input type="checkbox" id="enableCosmeticFiltering" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2 class="section-title">Whitelisted Sites</h2>
+      <p style="color: #666; margin-bottom: 16px; font-size: 14px;">
+        Sites on this list will not have ads blocked
+      </p>
+      <div id="whitelistContainer">
+        <div class="empty-state">No whitelisted sites</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2 class="section-title">Actions</h2>
+      <div class="action-buttons">
+        <button class="btn" id="saveBtn">Save Settings</button>
+        <button class="btn secondary" id="resetStatsBtn">Reset Statistics</button>
+        <button class="btn secondary" id="exportBtn">Export Settings</button>
+      </div>
+    </div>
+
+    <div class="footer">
+      <p>Ultimate AdBlocker v1.0.0 - Built for desktop and mobile</p>
+    </div>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>

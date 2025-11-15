@@ -1,0 +1,272 @@
+[
+  {
+    "id": 3001,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "/cookie-consent",
+      "resourceTypes": ["script"]
+    }
+  },
+  {
+    "id": 3002,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "/cookielaw",
+      "resourceTypes": ["script"]
+    }
+  },
+  {
+    "id": 3003,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||cookielaw.org",
+      "resourceTypes": ["script", "sub_frame"]
+    }
+  },
+  {
+    "id": 3004,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||onetrust.com",
+      "resourceTypes": ["script"]
+    }
+  },
+  {
+    "id": 3005,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "/gdpr-consent",
+      "resourceTypes": ["script"]
+    }
+  },
+  {
+    "id": 3006,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||quantcast.mgr.consensu.org",
+      "resourceTypes": ["script", "sub_frame"]
+    }
+  },
+  {
+    "id": 3007,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "/privacy-policy-banner",
+      "resourceTypes": ["script"]
+    }
+  },
+  {
+    "id": 3008,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "/newsletter-popup",
+      "resourceTypes": ["script"]
+    }
+  },
+  {
+    "id": 3009,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "/exit-intent",
+      "resourceTypes": ["script"]
+    }
+  },
+  {
+    "id": 3010,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||pushassist.com",
+      "resourceTypes": ["script"]
+    }
+  },
+  {
+    "id": 3011,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||pushcrew.com",
+      "resourceTypes": ["script"]
+    }
+  },
+  {
+    "id": 3012,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||onesignal.com",
+      "resourceTypes": ["script"]
+    }
+  },
+  {
+    "id": 3013,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||pusher.com/beams",
+      "resourceTypes": ["script"]
+    }
+  },
+  {
+    "id": 3014,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "/push-notification",
+      "resourceTypes": ["script"]
+    }
+  },
+  {
+    "id": 3015,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||intercom.io",
+      "resourceTypes": ["script", "sub_frame"]
+    }
+  },
+  {
+    "id": 3016,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||intercomcdn.com",
+      "resourceTypes": ["script"]
+    }
+  },
+  {
+    "id": 3017,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||drift.com",
+      "resourceTypes": ["script", "sub_frame"]
+    }
+  },
+  {
+    "id": 3018,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||zendesk.com/embeddable",
+      "resourceTypes": ["script", "sub_frame"]
+    }
+  },
+  {
+    "id": 3019,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||livechatinc.com",
+      "resourceTypes": ["script", "sub_frame"]
+    }
+  },
+  {
+    "id": 3020,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||tawk.to",
+      "resourceTypes": ["script", "sub_frame"]
+    }
+  },
+  {
+    "id": 3021,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||crisp.chat",
+      "resourceTypes": ["script", "sub_frame"]
+    }
+  },
+  {
+    "id": 3022,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "/live-chat",
+      "resourceTypes": ["script"]
+    }
+  },
+  {
+    "id": 3023,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "/livechat",
+      "resourceTypes": ["script"]
+    }
+  },
+  {
+    "id": 3024,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||wisepops.com",
+      "resourceTypes": ["script"]
+    }
+  },
+  {
+    "id": 3025,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||sumo.com",
+      "resourceTypes": ["script"]
+    }
+  },
+  {
+    "id": 3026,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||sumome.com",
+      "resourceTypes": ["script"]
+    }
+  },
+  {
+    "id": 3027,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||hello-bar.com",
+      "resourceTypes": ["script"]
+    }
+  },
+  {
+    "id": 3028,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||hellobar.com",
+      "resourceTypes": ["script"]
+    }
+  },
+  {
+    "id": 3029,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||optinmonster.com",
+      "resourceTypes": ["script"]
+    }
+  },
+  {
+    "id": 3030,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "/overlay-popup",
+      "resourceTypes": ["script"]
+    }
+  }
+]
